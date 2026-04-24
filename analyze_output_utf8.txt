@@ -1,0 +1,80 @@
+﻿Analyzing jurnal_mengajar...                                    
+
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\app\controllers\auth_controller.dart:122:11 - use_null_aware_elements
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\app\controllers\auth_controller.dart:123:11 - use_null_aware_elements
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:197:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:239:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:251:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:290:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:327:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:343:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:373:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\dashboard_admin.dart:385:51 - deprecated_member_use
+warning - The value of the local variable 'isValidated' isn't used - lib\app\jurnal_admin_detail.dart:16:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:91:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:143:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:159:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:238:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:240:66 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:257:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:259:70 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:293:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:314:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:317:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:339:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\jurnal_admin_detail.dart:342:58 - deprecated_member_use
+  error - Too many positional arguments: 0 expected, but 7 found - lib\app\jurnal_guru_detail_screen.dart:221:23 - extra_positional_arguments_could_be_named
+  error - Expected to find ')' - lib\app\jurnal_guru_detail_screen.dart:228:21 - expected_token
+  error - Expected an identifier - lib\app\jurnal_guru_detail_screen.dart:278:19 - missing_identifier
+  error - Expected to find ')' - lib\app\jurnal_guru_detail_screen.dart:278:19 - expected_token
+  error - Expected to find ',' - lib\app\jurnal_guru_detail_screen.dart:278:19 - expected_token
+  error - Expected an identifier - lib\app\jurnal_guru_detail_screen.dart:305:11 - missing_identifier
+  error - Expected to find ')' - lib\app\jurnal_guru_detail_screen.dart:305:11 - expected_token
+  error - Expected to find ';' - lib\app\jurnal_guru_detail_screen.dart:306:9 - expected_token
+warning - Dead code - lib\app\jurnal_guru_detail_screen.dart:306:10 - dead_code
+  error - Expected an identifier - lib\app\jurnal_guru_detail_screen.dart:306:10 - missing_identifier
+  error - Expected to find ';' - lib\app\jurnal_guru_detail_screen.dart:306:10 - expected_token
+  error - Unexpected text ';' - lib\app\jurnal_guru_detail_screen.dart:306:10 - unexpected_token
+  error - Expected an identifier - lib\app\jurnal_guru_detail_screen.dart:307:7 - missing_identifier
+  error - Expected to find ';' - lib\app\jurnal_guru_detail_screen.dart:307:7 - expected_token
+  error - Unexpected text ';' - lib\app\jurnal_guru_detail_screen.dart:307:7 - unexpected_token
+  error - Expected an identifier - lib\app\jurnal_guru_detail_screen.dart:307:8 - missing_identifier
+  error - Expected to find ';' - lib\app\jurnal_guru_detail_screen.dart:307:8 - expected_token
+  error - Unexpected text ';' - lib\app\jurnal_guru_detail_screen.dart:307:8 - unexpected_token
+  error - Expected an identifier - lib\app\jurnal_guru_detail_screen.dart:308:5 - missing_identifier
+  error - Unexpected text ';' - lib\app\jurnal_guru_detail_screen.dart:308:5 - unexpected_token
+   info - Unnecessary empty statement - lib\app\jurnal_guru_detail_screen.dart:308:6 - empty_statements
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:98:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:120:72 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:162:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:249:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:250:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:251:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:322:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:329:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:350:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\guru_detail_screen.dart:359:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_detail_screen.dart:67:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_detail_screen.dart:87:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_detail_screen.dart:89:75 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_detail_screen.dart:178:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_detail_screen.dart:180:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_detail_screen.dart:189:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_detail_screen.dart:220:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:129:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:139:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:187:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:188:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:192:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:193:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:197:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:198:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:202:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:203:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:207:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:208:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\app\master_data\siswa_screen.dart:216:54 - deprecated_member_use
+   info - The imported package 'supabase' isn't a dependency of the importing package - scratch\db_test.dart:1:8 - depend_on_referenced_packages
+   info - Don't invoke 'print' in production code - scratch\db_test.dart:12:5 - avoid_print
+   info - Don't invoke 'print' in production code - scratch\db_test.dart:14:5 - avoid_print
+
